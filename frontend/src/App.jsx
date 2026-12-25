@@ -10,6 +10,8 @@ import {
   PROJECTS,
   EDUCATION,
   CERTIFICATIONS,
+  ACHIEVEMENTS,
+  WORKSHOPS,
 } from "./data/portfolioData";
 
 export default function App() {
@@ -143,7 +145,11 @@ export default function App() {
   const filteredProjects = useMemo(() => {
     if (projectFilter === "all") return PROJECTS;
     if (projectFilter === "mern") {
-      return PROJECTS.filter((p) => p.technologies.some((t) => t.toLowerCase().includes("react") && t.toLowerCase().includes("node") || t.toLowerCase().includes("mern")));
+      return PROJECTS.filter(
+        (p) =>
+          p.filterTag === "mern" ||
+          p.technologies.some((t) => t.toLowerCase().includes("mern"))
+      );
     }
     if (projectFilter === "react") {
       return PROJECTS.filter((p) => p.technologies.some((t) => t.toLowerCase().includes("react")));
@@ -409,19 +415,8 @@ export default function App() {
               <a href={PERSONAL_INFO.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">
                 <Icon name="linkedin" size={20} />
               </a>
-              <a
-                href={`https://wa.me/916379567596?text=${encodeURIComponent("Hi Prasanna, I saw your portfolio and would like to connect!")}`}
-                target="_blank"
-                rel="noreferrer"
-                aria-label="WhatsApp"
-              >
-                <Icon name="whatsapp" size={20} />
-              </a>
               <a href={`mailto:${PERSONAL_INFO.email}`} aria-label="Email">
                 <Icon name="mail" size={20} />
-              </a>
-              <a href={`tel:${PERSONAL_INFO.phoneRaw}`} aria-label="Phone">
-                <Icon name="phone" size={20} />
               </a>
             </div>
           </div>
@@ -457,7 +452,7 @@ export default function App() {
 
             {/* Subtitle / Value Proposition */}
             <p className="hero-summary">
-              Hi, I'm <strong>{PERSONAL_INFO.name}</strong>, a MERN Stack Developer specializing in high-performance React architectures, Node.js & Express REST APIs, and database engineering with MongoDB & MySQL.
+              Hi, I'm <strong>{PERSONAL_INFO.name}</strong>, a recent AI & Data Science graduate and MERN Stack Developer skilled in React.js, Node.js, Python, Flask, MongoDB, MySQL, and PostgreSQL.
             </p>
 
             {/* Action Buttons */}
@@ -503,8 +498,8 @@ export default function App() {
                   <Icon name="briefcase" size={17} />
                 </span>
                 <div className="cred-text">
-                  <strong>2 Industry Internships</strong>
-                  <small>Z6 IT & NoviTech</small>
+                  <strong>3 Industry Internships</strong>
+                  <small>Excelencia, Z6 IT & NoviTech</small>
                 </div>
               </div>
               <div className="cred-chip">
@@ -538,15 +533,6 @@ export default function App() {
               >
                 <Icon name="linkedin" size={16} />
                 <span>LinkedIn</span>
-              </a>
-              <a
-                href={`https://wa.me/916379567596?text=${encodeURIComponent("Hi Prasanna, I saw your portfolio and would like to connect!")}`}
-                target="_blank"
-                rel="noreferrer"
-                className="meta-link meta-link-whatsapp"
-              >
-                <Icon name="whatsapp" size={16} />
-                <span>WhatsApp</span>
               </a>
             </div>
           </div>
@@ -664,28 +650,28 @@ export default function App() {
             <div className="about-text-card">
               <h3 className="about-subtitle">Full Stack Development & Engineering Foundations</h3>
               <p className="about-para">
-                I am an entry-level software engineer and MERN stack developer equipped with a solid foundation in computer science and artificial intelligence from <strong>Dhanalakshmi Srinivasan Engineering College (CGPA: 8.4)</strong>.
+                I am a recent graduate in Artificial Intelligence and Data Science from <strong>Dhanalakshmi Srinivasan Engineering College (Autonomous), Perambalur (CGPA: 8.4)</strong> with a strong interest in software development.
               </p>
               <p className="about-para">
-                Through hands-on internships at <strong>Z6 IT Technologies</strong> and <strong>NoviTech Info</strong>, along with developing multiple production-grade web applications, I have built real-world expertise in building modular React components, scalable Express.js backends, RESTful API endpoints, and database interactions using both MongoDB and MySQL.
+                Through hands-on internships at <strong>Excelencia ITech Consulting Pvt. Ltd.</strong>, <strong>Z6 IT Technologies</strong>, and <strong>NoviTech Info</strong>, along with building multiple client and personal web applications, I have gained practical expertise in React.js, Node.js, Express.js, Python, Flask, PHP, and database management with MongoDB, MySQL, and PostgreSQL.
               </p>
 
               <div className="about-highlights-grid">
                 <div className="highlight-pill">
                   <Icon name="check" size={16} />
-                  <span>Modular React & State Management</span>
+                  <span>React.js, JavaScript, HTML5 & CSS3</span>
                 </div>
                 <div className="highlight-pill">
                   <Icon name="check" size={16} />
-                  <span>RESTful API & CRUD Architecture</span>
+                  <span>Node.js, Express, Python & Flask APIs</span>
                 </div>
                 <div className="highlight-pill">
                   <Icon name="check" size={16} />
-                  <span>JWT-Based Authentication</span>
+                  <span>CRUD, API Integration & Debugging</span>
                 </div>
                 <div className="highlight-pill">
                   <Icon name="check" size={16} />
-                  <span>NoSQL (MongoDB) & Relational (MySQL)</span>
+                  <span>MongoDB, MySQL & PostgreSQL</span>
                 </div>
               </div>
             </div>
@@ -705,17 +691,6 @@ export default function App() {
                     title="Click to copy email"
                   >
                     <span>{PERSONAL_INFO.email}</span>
-                    <Icon name="copy" size={14} />
-                  </button>
-                </div>
-                <div className="detail-item">
-                  <span className="detail-label">Phone:</span>
-                  <button
-                    className="detail-copy-btn"
-                    onClick={() => handleCopy(PERSONAL_INFO.phone, "Phone")}
-                    title="Click to copy phone"
-                  >
-                    <span>{PERSONAL_INFO.phone}</span>
                     <Icon name="copy" size={14} />
                   </button>
                 </div>
@@ -870,9 +845,13 @@ export default function App() {
                         status: "Available for Hire (Immediate Joiner)",
                         degree: EDUCATION.degree,
                         cgpa: EDUCATION.cgpa,
-                        internships: ["Z6 IT Technologies", "NoviTech Info"],
-                        primaryStack: ["React 19", "Node.js", "Express.js", "MongoDB", "MySQL"],
-                        contact: { email: PERSONAL_INFO.email, phone: PERSONAL_INFO.phone },
+                        internships: [
+                          "Excelencia ITech Consulting Pvt. Ltd.",
+                          "Z6 IT Technologies",
+                          "NoviTech Info",
+                        ],
+                        primaryStack: ["React.js", "Node.js", "Express.js", "Python", "Flask", "MongoDB", "MySQL", "PostgreSQL"],
+                        contact: { email: PERSONAL_INFO.email },
                       },
                       null,
                       2
@@ -933,11 +912,11 @@ export default function App() {
                   <code>
 {`// technical-architecture.js
 export const engineeringProfile = {
-  frontend: ["React.js (19)", "Hooks & State", "Component Architecture", "Responsive CSS3"],
-  backend: ["Node.js", "Express.js", "RESTful Routing", "Middleware", "PHP"],
-  database: ["MongoDB (Mongoose ODM)", "MySQL (Relational Tables & Joins)"],
-  security: ["JWT Authentication", "CORS Configuration", "Input Sanitization"],
-  tooling: ["Git / GitHub", "VS Code", "Vercel Deployment", "Postman", "XAMPP"]
+  frontend: ["React.js", "JavaScript", "HTML5", "CSS3", "Responsive Web Design"],
+  backend: ["Node.js", "Express.js", "Python", "Flask", "RESTful APIs", "PHP"],
+  database: ["MongoDB", "MySQL", "PostgreSQL"],
+  concepts: ["CRUD Operations", "API Integration", "Debugging", "Database Management"],
+  tooling: ["Git", "GitHub", "VS Code", "Postman", "XAMPP"]
 };`}
                   </code>
                 </pre>
@@ -951,7 +930,6 @@ $ curl -X GET https://api.prasanna.dev/v1/availability
 > Status: 200 OK
 > Candidate: Prasanna P (MERN Developer)
 > Direct Email: ${PERSONAL_INFO.email}
-> Phone & WhatsApp: ${PERSONAL_INFO.phone}
 > Notice Period: Immediate / Ready to Join
 > Location: Tamil Nadu, India (Open to Relocation / Remote)`}
                   </code>
@@ -1032,7 +1010,7 @@ $ curl -X GET https://api.prasanna.dev/v1/availability
           {/* Project Category Filter */}
           <div className="project-filter-bar">
             {[
-              { id: "all", label: "All Projects (4)" },
+              { id: "all", label: `All Projects (${PROJECTS.length})` },
               { id: "mern", label: "MERN Stack" },
               { id: "react", label: "React & Node" },
               { id: "php", label: "PHP & MySQL" },
@@ -1155,20 +1133,74 @@ $ curl -X GET https://api.prasanna.dev/v1/availability
               </div>
               <h3 className="degree-title">{EDUCATION.degree}</h3>
               <h4 className="institution-name">{EDUCATION.institution}</h4>
-              <p className="institution-location">{EDUCATION.location}</p>
+              <p className="institution-location">{EDUCATION.location} · {EDUCATION.period}</p>
 
               <div className="degree-meta">
                 <div className="cgpa-pill">
                   <span className="cgpa-label">Cumulative CGPA:</span>
-                  <span className="cgpa-num">{EDUCATION.cgpa} / 10.0</span>
+                  <span className="cgpa-num">{EDUCATION.cgpa} / 10</span>
                 </div>
                 <div className="grad-pill">
-                  <span className="grad-label">Graduation Year:</span>
-                  <span className="grad-val">{EDUCATION.gradYear}</span>
+                  <span className="grad-label">Graduation:</span>
+                  <span className="grad-val">{EDUCATION.period}</span>
                 </div>
               </div>
 
               <p className="degree-desc">{EDUCATION.details}</p>
+
+              <div className="degree-meta" style={{ marginTop: "1.25rem", marginBottom: 0 }}>
+                <div className="cgpa-pill">
+                  <span className="cgpa-label">HSC (12th) · {EDUCATION.hscBoard}:</span>
+                  <span className="cgpa-num">{EDUCATION.hsc}</span>
+                </div>
+                <div className="grad-pill">
+                  <span className="grad-label">SSLC (10th) · {EDUCATION.sslcBoard}:</span>
+                  <span className="grad-val">{EDUCATION.sslc}</span>
+                </div>
+              </div>
+
+              {/* Achievements */}
+              <div style={{ marginTop: "1.75rem", paddingTop: "1.25rem", borderTop: "1px solid var(--border-subtle)" }}>
+                <h4 className="certs-heading" style={{ fontSize: "1.1rem", marginBottom: "0.85rem" }}>
+                  <Icon name="star" size={18} />
+                  <span>Achievements</span>
+                </h4>
+                <div className="certs-list">
+                  {ACHIEVEMENTS.map((ach, aIdx) => (
+                    <div key={aIdx} className="cert-card">
+                      <div className="cert-icon-box">
+                        <Icon name={ach.icon} size={18} />
+                      </div>
+                      <div className="cert-content">
+                        <h4 className="cert-title">{ach.title}</h4>
+                        <span className="cert-issuer">{ach.issuer}</span>
+                        <p className="cert-desc">{ach.desc}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Workshops */}
+              <div style={{ marginTop: "1.5rem", paddingTop: "1.25rem", borderTop: "1px solid var(--border-subtle)" }}>
+                <h4 className="certs-heading" style={{ fontSize: "1.1rem", marginBottom: "0.85rem" }}>
+                  <Icon name="sparkles" size={18} />
+                  <span>Workshops</span>
+                </h4>
+                <div className="certs-list">
+                  {WORKSHOPS.map((ws, wIdx) => (
+                    <div key={wIdx} className="cert-card">
+                      <div className="cert-icon-box">
+                        <Icon name={ws.icon} size={18} />
+                      </div>
+                      <div className="cert-content">
+                        <h4 className="cert-title">{ws.title}</h4>
+                        <span className="cert-issuer">{ws.organizer}</span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
             </div>
 
             {/* Certifications Box */}
@@ -1225,19 +1257,17 @@ $ curl -X GET https://api.prasanna.dev/v1/availability
                   Open to full-time or internship opportunities in Chennai, Bangalore, Hyderabad, Coimbatore, Trichy, or Remote.
                 </p>
                 <a
-                  href={`https://wa.me/916379567596?text=${encodeURIComponent("Hi Prasanna, I saw your portfolio and would like to discuss a job opening at our company!")}`}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn btn-primary btn-sm fast-track-whatsapp-btn"
+                  href={`mailto:${PERSONAL_INFO.email}`}
+                  className="btn btn-primary btn-sm"
                 >
-                  <Icon name="whatsapp" size={16} />
-                  <span>Quick WhatsApp Connect</span>
+                  <Icon name="mail" size={16} />
+                  <span>Quick Email Connect</span>
                 </a>
               </div>
 
               <h3 className="panel-title">Let's discuss opportunities</h3>
               <p className="panel-text">
-                I am actively seeking an entry-level software development role in full-stack web engineering, React.js, and Node.js development. Feel free to connect via phone, email, or LinkedIn.
+                I am actively seeking an entry-level software development role in full-stack web engineering, React.js, and Node.js development. Feel free to connect via email or LinkedIn.
               </p>
 
               <div className="contact-action-cards">
@@ -1262,25 +1292,6 @@ $ curl -X GET https://api.prasanna.dev/v1/availability
 
                 <div className="contact-chip">
                   <div className="chip-icon">
-                    <Icon name="phone" size={20} />
-                  </div>
-                  <div className="chip-info">
-                    <span className="chip-label">Phone & WhatsApp</span>
-                    <a href={`tel:${PERSONAL_INFO.phoneRaw}`} className="chip-value">
-                      {PERSONAL_INFO.phone}
-                    </a>
-                  </div>
-                  <button
-                    className="copy-chip-btn"
-                    onClick={() => handleCopy(PERSONAL_INFO.phone, "Phone")}
-                    title="Copy Phone"
-                  >
-                    <Icon name="copy" size={16} />
-                  </button>
-                </div>
-
-                <div className="contact-chip">
-                  <div className="chip-icon">
                     <Icon name="map-pin" size={20} />
                   </div>
                   <div className="chip-info">
@@ -1291,15 +1302,6 @@ $ curl -X GET https://api.prasanna.dev/v1/availability
               </div>
 
               <div className="social-links-bar">
-                <a
-                  href={`https://wa.me/916379567596?text=${encodeURIComponent("Hi Prasanna, I saw your portfolio and would like to connect!")}`}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="social-pill whatsapp-pill"
-                >
-                  <Icon name="whatsapp" size={18} />
-                  <span>WhatsApp Chat</span>
-                </a>
                 <a
                   href={PERSONAL_INFO.linkedin}
                   target="_blank"

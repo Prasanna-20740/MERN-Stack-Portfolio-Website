@@ -1,12 +1,12 @@
 // Portfolio Data extracted directly from Prasanna P's Resume
 export const PERSONAL_INFO = {
   name: "Prasanna P",
-  title: "MERN Full Stack Developer",
+  title: "MERN Stack Developer",
   badge: "Entry-Level Software Developer",
   location: "Chennai, Tamil Nadu, India",
   email: "Prasanna812005@gmail.com",
-  phone: "+91 6379567596",
-  phoneRaw: "+916379567596",
+  phone: "",
+  phoneRaw: "",
   linkedin: "https://www.linkedin.com/in/prasanna-p20/",
   linkedinDisplay: "linkedin.com/in/prasanna-p20",
   github: "https://github.com/Prasanna-20740",
@@ -14,41 +14,41 @@ export const PERSONAL_INFO = {
   resumePdf: "/Prasanna_Resume.pdf",
   profileImage: "/images/profile.png",
   shortBio:
-    "Motivated MERN Stack Developer specializing in React.js, Node.js, Express & MongoDB. Experienced with 2 industry internships building scalable web applications and RESTful APIs.",
+    "Recent graduate in Artificial Intelligence and Data Science skilled in JavaScript, React.js, Node.js, Python, and Flask. Experienced across 3 industry internships building scalable web applications and RESTful APIs.",
   summary:
-    "Motivated MERN Stack Developer seeking an entry-level software development opportunity to apply skills in React.js, Node.js, Express.js, MongoDB, JavaScript, HTML and CSS. Experienced through internships and projects in building responsive web interfaces, reusable React components, RESTful APIs, CRUD operations, and database-driven applications. Eager to contribute to a development team, learn industry best practices, and deliver reliable, user-friendly web solutions.",
+    "Recent graduate in Artificial Intelligence and Data Science with a strong interest in software development. Possess knowledge of JavaScript, React.js, Node.js, Python, and Flask, with hands-on experience in developing web applications. Eager to learn new technologies and contribute to an organization's growth as a Software Developer.",
   stats: [
     { label: "Academic CGPA", value: "8.4", sub: "B.Tech AI & Data Science" },
-    { label: "Industry Internships", value: "2", sub: "Web & MERN Full Stack" },
-    { label: "Production Projects", value: "15+", sub: "Live Demos Available" },
-    { label: "Certifications", value: "5", sub: "TCS iON, Testing & JS" },
+    { label: "Industry Internships", value: "3", sub: "Excelencia, Z6 IT & NoviTech" },
+    { label: "Production Projects", value: "15+", sub: "Live & Client Websites" },
+    { label: "Certifications", value: "6", sub: "Python, JS, Testing & TCS iON" },
   ],
 };
 
 export const WHY_HIRE_ME = [
   {
     icon: "code",
-    title: "Full-Stack MERN Expertise",
+    title: "Full-Stack MERN & Python Expertise",
     badge: "End-to-End Development",
-    desc: "Skilled in building modular React 19 component architectures, scalable Node.js & Express REST APIs, and database schemas with MongoDB & MySQL.",
+    desc: "Skilled in building modular React.js component architectures, Node.js, Express, Python & Flask REST APIs, and databases with MongoDB, MySQL & PostgreSQL.",
   },
   {
     icon: "briefcase",
-    title: "2 Industry Internships",
+    title: "3 Industry Internships",
     badge: "Production Experience",
-    desc: "Hands-on experience at Z6 IT Technologies and NoviTech Info delivering responsive client web pages, JWT authentication, and API integrations.",
+    desc: "Hands-on experience at Excelencia ITech Consulting Pvt. Ltd., Z6 IT Technologies, and NoviTech Info delivering responsive client web pages, Python & React apps, SEO, and API integrations.",
   },
   {
     icon: "award",
     title: "Strong Academic Foundations (8.4 CGPA)",
     badge: "B.Tech AI & Data Science",
-    desc: "Rigorous analytical and problem-solving skills with solid grounding in data structures, algorithms, databases, and modern software engineering.",
+    desc: "Rigorous analytical and problem-solving skills with solid grounding in software development, databases, debugging, and modern web engineering.",
   },
   {
     icon: "sparkles",
     title: "Clean Code & Rapid Execution",
     badge: "Immediate Joiner",
-    desc: "Passionate about writing clean, maintainable, mobile-first code using Git version control. Available immediately for full-time or internship roles.",
+    desc: "Passionate about writing clean, maintainable, mobile-first code using Git version control. Eager to learn new technologies and contribute as a Software Developer.",
   },
 ];
 
@@ -71,8 +71,9 @@ export const SKILL_CATEGORIES = [
     skills: [
       { name: "Node.js", level: 88, badge: "Proficient", desc: "Event-driven runtime, NPM packages, Async I/O, Server setups" },
       { name: "Express.js", level: 90, badge: "Advanced", desc: "RESTful Routing, Middleware Chains, CORS, API Architecture" },
-      { name: "RESTful APIs", level: 92, badge: "Advanced", desc: "CRUD Operations, HTTP status codes, JSON payload design" },
-      { name: "PHP", level: 82, badge: "Intermediate", desc: "Server-side scripting, Session management, MySQL integration" },
+      { name: "Python & Flask", level: 84, badge: "Proficient", desc: "Backend web applications, REST API development, server logic" },
+      { name: "RESTful APIs", level: 92, badge: "Advanced", desc: "CRUD Operations, API Integration, HTTP status codes, JSON design" },
+      { name: "PHP", level: 82, badge: "Intermediate", desc: "Server-side scripting, client project backends, MySQL integration" },
     ],
   },
   {
@@ -82,57 +83,197 @@ export const SKILL_CATEGORIES = [
     skills: [
       { name: "MongoDB", level: 88, badge: "Proficient", desc: "NoSQL document collections, BSON, Mongoose ODM schemas" },
       { name: "MySQL", level: 86, badge: "Proficient", desc: "Relational tables, Primary & Foreign keys, Complex Queries, Joins" },
-      { name: "CRUD Operations", level: 94, badge: "Expert", desc: "Robust data creation, querying, updates, and deletion logic" },
+      { name: "PostgreSQL", level: 82, badge: "Proficient", desc: "Relational database management, structured schemas, SQL querying" },
+      { name: "CRUD & Database Management", level: 94, badge: "Expert", desc: "Robust data creation, querying, updates, and deletion logic" },
     ],
   },
   {
     id: "tools",
-    title: "Tools & Environments",
+    title: "Tools & Core Concepts",
     icon: "tool",
     skills: [
       { name: "Git & GitHub", level: 88, badge: "Proficient", desc: "Version control, commit branching, remote repository management" },
       { name: "VS Code", level: 95, badge: "Expert", desc: "Primary IDE, linting, debugging, productivity extensions" },
-      { name: "phpMyAdmin & XAMPP", level: 88, badge: "Proficient", desc: "Local server testing, database administration, SQL dumps" },
-      { name: "JWT Authentication", level: 85, badge: "Proficient", desc: "Token generation, authorization headers, route protection" },
+      { name: "Postman", level: 88, badge: "Proficient", desc: "REST API testing, request validation, endpoint debugging" },
+      { name: "XAMPP & phpMyAdmin", level: 88, badge: "Proficient", desc: "Local server testing, database administration, SQL management" },
+      { name: "Debugging & API Integration", level: 90, badge: "Advanced", desc: "Frontend-backend integration, troubleshooting, and testing workflows" },
     ],
   },
 ];
 
 export const INTERNSHIPS = [
   {
+    role: "Python & React Development Intern",
+    company: "Excelencia ITech Consulting Pvt. Ltd. · Chennai, Tamil Nadu",
+    period: "Nov 2026 – Present",
+    badge: "On-site Internship",
+    tech: ["Python", "React.js", "REST APIs", "Frontend UI", "Backend Development"],
+    achievements: [
+      "Developing web applications using Python and React.js.",
+      "Building responsive and user-friendly frontend components using React.js.",
+      "Learning and implementing backend development concepts using Python.",
+      "Working with REST APIs for frontend and backend integration.",
+      "Improving practical development skills through real-time tasks and project-based learning.",
+      "Collaborating with the development team to understand software development workflows.",
+    ],
+  },
+  {
     role: "Website Development Intern",
     company: "Z6 IT Technologies Private Limited",
-    period: "Jul 2026 – Sep 2026",
-    badge: "Recent Internship",
-    tech: ["HTML5", "CSS3", "JavaScript", "Responsive Design", "Cross-Browser UI"],
+    period: "Jul 2026 – Oct 2026 · 3 Months",
+    badge: "Offline Internship",
+    tech: ["HTML5", "CSS3", "JavaScript", "React.js", "PHP", "MERN Stack", "SEO"],
     achievements: [
-      "Contributed to real-time website development projects as part of the core website team.",
-      "Designed responsive landing pages using HTML, CSS, JavaScript, and frontend technologies.",
-      "Developed an Event Management Page with responsive UI and structured content sections.",
-      "Converted UI designs into responsive layouts and reusable frontend components.",
-      "Supported website content updates, layout optimization, and cross-browser compatibility.",
+      "Worked on real-time web development projects using HTML, CSS, JavaScript, React.js, PHP, and other frontend technologies.",
+      "Developed and maintained responsive web pages and contributed to live website design and development.",
+      "Worked on SEO optimization, including SEO content integration and website improvements.",
+      "Developed daily task-based web applications using PHP and frontend technologies.",
+      "Built a personal portfolio website using the MERN stack and completed multiple mini projects.",
+      "Gained hands-on experience in real-time project development, debugging, and teamwork.",
     ],
   },
   {
     role: "MERN Full Stack Development Intern",
     company: "NoviTech Info",
-    period: "Jul 2025 – Aug 2025",
-    badge: "Full Stack Internship",
-    tech: ["MongoDB", "Express.js", "React.js", "Node.js", "RESTful APIs", "JWT Auth"],
+    period: "Jul 2025 – Aug 2025 · 1 Month",
+    badge: "Online Internship",
+    tech: ["MERN Stack", "React.js", "HTML5", "CSS3", "JavaScript"],
     achievements: [
-      "Built full-stack applications using MongoDB, Express.js, React.js, and Node.js.",
-      "Developed and integrated RESTful APIs with React frontend applications.",
-      "Implemented JWT-based authentication and authorization.",
-      "Used MongoDB for application data storage and backend integration.",
+      "Completed a one-month online internship focused on MERN Stack development.",
+      "Developed a Construction Website Frontend Project using React.js, HTML, CSS, and JavaScript.",
+      "Gained practical experience in responsive web design, component-based development, and frontend implementation.",
     ],
   },
 ];
 
 export const PROJECTS = [
   {
+    id: "construction-landing",
+    title: "Construction Landing Page",
+    category: "MERN Stack Application",
+    filterTag: "mern",
+    badge: "Featured Project",
+    technologies: ["MERN Stack", "React.js", "Node.js", "Express.js", "MongoDB"],
+    liveUrl: "",
+    githubUrl: "https://github.com/Prasanna-20740",
+    image: "",
+    fallbackIcon: "briefcase",
+    overview:
+      "A responsive construction company landing page built with modern frontend layouts and MERN stack architecture.",
+    bullets: [
+      "Designed and developed a responsive construction company landing page.",
+      "Focused on frontend development, website layout, and responsive design.",
+    ],
+    highlights: [
+      "Responsive Construction Layout",
+      "Modular React Components",
+      "MERN Stack Architecture",
+      "Mobile-First UI Design",
+    ],
+  },
+  {
+    id: "mern-portfolio",
+    title: "Personal Portfolio Website",
+    category: "MERN Stack Application",
+    filterTag: "mern",
+    badge: "Full Stack Portfolio",
+    technologies: ["MERN Stack", "React.js", "Node.js", "Express.js", "MongoDB"],
+    liveUrl: "https://mern-stack-portfolio-website-khaki.vercel.app",
+    githubUrl: "https://github.com/Prasanna-20740",
+    image: "/images/mern-portfolio-showcase.png",
+    fallbackIcon: "briefcase",
+    overview:
+      "A modern personal portfolio website designed and developed to showcase technical skills, projects, internships, and professional information, deployed on Vercel.",
+    bullets: [
+      "Designed and developed a personal portfolio website to showcase technical skills, projects, and professional information.",
+      "Deployed the website using Vercel with RESTful contact API integration.",
+    ],
+    highlights: [
+      "Custom Vanilla CSS Design System",
+      "RESTful Contact API Integration",
+      "MongoDB Database Records",
+      "Vercel Production Deployment",
+    ],
+  },
+  {
+    id: "propflow-crm",
+    title: "PropFlow CRM",
+    category: "Database-Driven Web Portal",
+    filterTag: "php",
+    badge: "Commercial CRM",
+    technologies: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL", "phpMyAdmin"],
+    liveUrl: "https://propflowcrm.gt.tc",
+    githubUrl: "https://github.com/Prasanna-20740",
+    image: "/images/propflow-crm-showcase.png",
+    fallbackIcon: "server",
+    overview:
+      "A web-based CRM project focused on property-related business management, real estate records, and user interface implementation.",
+    bullets: [
+      "Developed a web-based CRM project focused on property-related business management.",
+      "Worked on website development and user interface implementation using PHP and MySQL.",
+    ],
+    highlights: [
+      "PHP Server-Side Architecture",
+      "MySQL & phpMyAdmin Integration",
+      "Property Business Management",
+      "Live Production Deployment",
+    ],
+  },
+  {
+    id: "kids-dentistry-landing",
+    title: "Client Website – Kids Dentistry Landing Page",
+    category: "Client-Based Project · Z6 IT Technologies",
+    filterTag: "php",
+    badge: "Client Project",
+    technologies: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL", "phpMyAdmin"],
+    liveUrl: "",
+    githubUrl: "https://github.com/Prasanna-20740",
+    image: "",
+    fallbackIcon: "sparkles",
+    overview:
+      "A client-based service landing page developed for Supreme Elite Clinic with responsive design and local SEO optimization.",
+    bullets: [
+      "Contributed to frontend development of a client-based service landing page for Supreme Elite Clinic.",
+      "Worked on service page design, SEO-friendly content integration, and local SEO requirements.",
+      "Developed the page based on client requirements.",
+    ],
+    highlights: [
+      "Supreme Elite Clinic Client Project",
+      "Local SEO Content Integration",
+      "Service Page UI Design",
+      "Responsive Frontend Architecture",
+    ],
+  },
+  {
+    id: "daeventz-landing",
+    title: "DaEventz – Event Management Landing Page",
+    category: "Client-Based Project · Z6 IT Technologies",
+    filterTag: "php",
+    badge: "Client Project",
+    technologies: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL", "phpMyAdmin"],
+    liveUrl: "",
+    githubUrl: "https://github.com/Prasanna-20740",
+    image: "",
+    fallbackIcon: "zap",
+    overview:
+      "A responsive event management landing page featuring custom UI layouts, local backend email functionality, and complete functionality testing.",
+    bullets: [
+      "Developed responsive landing page interfaces using frontend web technologies.",
+      "Worked on frontend design, page layouts, and user interface implementation based on client requirements.",
+      "Implemented and tested backend email functionality in the local development environment.",
+      "Contributed to complete landing page development and functionality testing.",
+    ],
+    highlights: [
+      "Event Management Page Layouts",
+      "Backend Email Functionality",
+      "Client-Driven UI Implementation",
+      "End-to-End Functionality Testing",
+    ],
+  },
+  {
     id: "student-registration",
     title: "Student Registration System",
-    category: "Full Stack MERN & MySQL",
+    category: "Full Stack React & MySQL",
     filterTag: "react",
     badge: "Featured Application",
     technologies: ["React.js", "Node.js", "Express.js", "MySQL", "CSS3"],
@@ -155,63 +296,13 @@ export const PROJECTS = [
     ],
   },
   {
-    id: "mern-portfolio",
-    title: "Personal Portfolio Website",
-    category: "MERN Stack Application",
-    filterTag: "mern",
-    badge: "Full Stack Portfolio",
-    technologies: ["MERN Stack", "React.js", "Node.js", "Express.js", "MongoDB", "CSS3"],
-    liveUrl: "https://mern-stack-portfolio-website-khaki.vercel.app",
-    githubUrl: "https://github.com/Prasanna-20740",
-    image: "/images/mern-portfolio-showcase.png",
-    fallbackIcon: "briefcase",
-    overview:
-      "A high-performance modern portfolio web application showcasing projects, technical competencies, and an interactive contact system backed by MongoDB.",
-    bullets: [
-      "Developed a modern, responsive portfolio website using the complete MERN stack architecture.",
-      "Built reusable React components and RESTful APIs with Node.js and Express.js.",
-      "Integrated MongoDB for dynamic portfolio data handling and seamless contact form submission management.",
-    ],
-    highlights: [
-      "Custom Vanilla CSS Design System",
-      "RESTful Contact API Integration",
-      "MongoDB Database Records",
-      "100% Mobile & Desktop Responsive",
-    ],
-  },
-  {
-    id: "propflow-crm",
-    title: "PropFlow CRM Portal",
-    category: "Database-Driven Web Portal",
-    filterTag: "php",
-    badge: "Commercial CRM",
-    technologies: ["PHP", "MySQL", "JavaScript", "HTML5", "CSS3"],
-    liveUrl: "https://propflowcrm.gt.tc",
-    githubUrl: "https://github.com/Prasanna-20740",
-    image: "/images/propflow-crm-showcase.png",
-    fallbackIcon: "server",
-    overview:
-      "A property management CRM portal developed to streamline real estate records, inquiries, and customer interaction logs.",
-    bullets: [
-      "Developed a CRM portal for managing property-related information, client leads, and real estate records.",
-      "Implemented database-driven backend functionality using PHP and structured MySQL relational schemas.",
-      "Optimized query performance for rapid property record retrieval and categorized filtering.",
-    ],
-    highlights: [
-      "PHP Server-Side Architecture",
-      "MySQL Relational Data Design",
-      "Lead & Property Tracking",
-      "Live Production Deployment",
-    ],
-  },
-  {
     id: "daily-news",
     title: "Daily News Update & Management System",
     category: "Dynamic Content Management System",
     filterTag: "php",
     badge: "Full CMS & Portal",
     technologies: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL", "XAMPP", "phpMyAdmin"],
-    liveUrl: "https://github.com/Prasanna-20740",
+    liveUrl: "",
     githubUrl: "https://github.com/Prasanna-20740",
     image: "/images/daily-news-showcase.png",
     adminImage: "/images/daily-news-admin-clean.png",
@@ -234,18 +325,42 @@ export const PROJECTS = [
 ];
 
 export const EDUCATION = {
-  degree: "B.Tech – Artificial Intelligence and Data Science",
+  degree: "Bachelor of Technology (B.Tech) – Artificial Intelligence and Data Science",
   institution: "Dhanalakshmi Srinivasan Engineering College (Autonomous)",
   location: "Perambalur, Tamil Nadu",
+  period: "2022 – 2026",
   cgpa: "8.4",
   gradYear: "2026",
   sslc: "98%",
+  sslcBoard: "Tamil Nadu State Board",
   hsc: "72%",
+  hscBoard: "Tamil Nadu State Board",
   details:
-    "Comprehensive engineering curriculum blending core software engineering, modern web technologies, data structures, algorithm design, relational & NoSQL databases, and machine learning fundamentals.",
+    "Comprehensive engineering curriculum blending core software engineering, modern web technologies, data structures, algorithm design, relational & NoSQL databases, and AI fundamentals.",
 };
 
 export const CERTIFICATIONS = [
+  {
+    title: "Ultimate Beginner's JavaScript Course",
+    issuer: "Learnz Development Hub",
+    category: "Web Development",
+    icon: "code",
+    desc: "Core JavaScript engine, async programming, DOM manipulation, ES6+ features, and web scripting.",
+  },
+  {
+    title: "Python (Beginner Level)",
+    issuer: "Udemy",
+    category: "Programming",
+    icon: "cpu",
+    desc: "Python fundamentals, data structures, functions, scripting, and backend programming foundations.",
+  },
+  {
+    title: "Microsoft Advanced Excel",
+    issuer: "Microsoft Competency",
+    category: "Data & Analytics",
+    icon: "file-text",
+    desc: "Complex data modeling, formulas, pivot tables, statistical analysis, and spreadsheet automation.",
+  },
   {
     title: "Introduction to Software Testing",
     issuer: "Technical Certification",
@@ -261,24 +376,37 @@ export const CERTIFICATIONS = [
     desc: "Industry readiness, business communication, presentation, IT work culture, and problem-solving.",
   },
   {
-    title: "Ultimate Beginner’s JavaScript Course",
-    issuer: "Learnz Development Hub",
-    category: "Web Development",
-    icon: "code",
-    desc: "Core JavaScript engine, async programming, DOM manipulation, ES6+ features, and web scripting.",
+    title: "TCS iON Introduction To Soft Skills",
+    issuer: "Tata Consultancy Services (TCS)",
+    category: "Communication & Soft Skills",
+    icon: "award",
+    desc: "Workplace communication, collaboration, interpersonal skills, and professional etiquette.",
   },
+];
+
+export const ACHIEVEMENTS = [
   {
-    title: "Microsoft Advanced Excel",
-    issuer: "Microsoft Competency",
-    category: "Data & Analytics",
-    icon: "file-text",
-    desc: "Complex data modeling, formulas, pivot tables, statistical analysis, and spreadsheet automation.",
-  },
-  {
-    title: "GET – Junior Grade Typewriting English",
+    title: "Government Technical Examination (GTE) – Junior Grade Typewriting in English",
     issuer: "Government Technical Examination",
-    category: "Technical Skill",
     icon: "edit-3",
-    desc: "Accredited high-speed, precision keyboard typing and technical formatting proficiency.",
+    desc: "Completed accredited technical examination demonstrating precision typing speed and documentation proficiency in English.",
+  },
+];
+
+export const WORKSHOPS = [
+  {
+    title: "UI/UX And No Code Workshop",
+    organizer: "Skill Dragon",
+    icon: "sparkles",
+  },
+  {
+    title: "No Code Workshop",
+    organizer: "Skill Dragon",
+    icon: "zap",
+  },
+  {
+    title: "Logical And Design Thinking Workshop",
+    organizer: "Rathinam Group Of Institutions",
+    icon: "cpu",
   },
 ];
